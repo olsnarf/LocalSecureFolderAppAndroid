@@ -1,0 +1,157 @@
+<resources>
+    <string name="app_name">VaultLock</string>
+
+    <!-- Onboarding & Lock Screen -->
+    <string name="vault_tagline">Private encrypted media vault</string>
+    <string name="setup_welcome_title">Protect Your Private Media</string>
+    <string name="setup_welcome_body">Photos and videos you import are encrypted on this device with AES-256-GCM and stay hidden behind your PIN.</string>
+    <string name="setup_get_started">Create Vault PIN</string>
+    <string name="setup_pin_length_label">PIN Length</string>
+    <string name="pin_4_digits">4 digits</string>
+    <string name="pin_6_digits">6 digits</string>
+    <string name="create_pin_title">Choose a Vault PIN</string>
+    <string name="create_pin_subtitle">This PIN unlocks your encrypted folder</string>
+    <string name="confirm_pin_title">Confirm Your PIN</string>
+    <string name="confirm_pin_subtitle">Re-enter your PIN to verify</string>
+    <string name="pin_mismatch_error">PINs do not match. Try again.</string>
+    <string name="enter_pin_title">Unlock VaultLock</string>
+    <string name="enter_pin_subtitle">Enter your PIN to access hidden media</string>
+    <string name="wrong_pin_error">Incorrect PIN. %1$d attempts remaining before cooldown.</string>
+    <string name="lockout_message">Too many attempts. Try again in %1$ds.</string>
+    <string name="forgot_pin">Forgot PIN?</string>
+    <string name="biometric_prompt_title">Unlock VaultLock</string>
+    <string name="biometric_prompt_subtitle">Confirm your identity to open your secure folder</string>
+    <string name="biometric_prompt_negative">Use PIN</string>
+
+    <!-- Recovery Code -->
+    <string name="recovery_title">Save Your Recovery Code</string>
+    <string name="recovery_body">Store this code somewhere safe. It is the only way to reset your PIN if you forget it.</string>
+    <string name="recovery_copy">Copy Code</string>
+    <string name="recovery_copied">Recovery code copied</string>
+    <string name="recovery_confirm_checkbox">I have saved this recovery code safely</string>
+    <string name="recovery_continue">Open Secure Vault</string>
+    <string name="reset_pin_title">Reset Vault PIN</string>
+    <string name="reset_pin_body">Enter the 8-character recovery code created during setup.</string>
+    <string name="reset_pin_label">Recovery code</string>
+    <string name="reset_pin_action">Verify Code</string>
+    <string name="reset_pin_invalid">Invalid recovery code. Please check and try again.</string>
+
+    <!-- Navigation -->
+    <string name="nav_vault">Vault</string>
+    <string name="nav_folders">Folders</string>
+    <string name="nav_settings">Security</string>
+
+    <!-- Vault Screen -->
+    <string name="vault_title">VaultLock</string>
+    <string name="action_lock_now">Lock vault</string>
+    <string name="action_import">Hide media</string>
+    <string name="action_import_photos">Photos</string>
+    <string name="action_import_videos">Videos</string>
+    <string name="action_import_both">Photos &amp; Videos</string>
+    <string name="filter_all">All</string>
+    <string name="filter_photos">Photos</string>
+    <string name="filter_videos">Videos</string>
+    <string name="filter_favorites">Favorites</string>
+    <string name="sort_newest">Newest first</string>
+    <string name="sort_oldest">Oldest first</string>
+    <string name="sort_name">Name (A–Z)</string>
+    <string name="sort_size">Largest first</string>
+    <string name="empty_vault_title">Your vault is empty</string>
+    <string name="empty_vault_body">Tap Hide Media to import private photos or videos using the system picker and encrypt them on this device.</string>
+    <string name="empty_filter_title">No matching items</string>
+    <string name="empty_filter_body">Try another filter or import new media into this folder.</string>
+    <string name="importing_progress">Encrypting %1$d of %2$d…</string>
+    <string name="import_done_message">Encrypted %1$d item(s). Remove originals from your Gallery app to finish hiding them.</string>
+    <string name="import_failed_message">Could not import %1$d item(s).</string>
+    <string name="export_success">Saved copy using your selected location.</string>
+    <string name="export_failed">Could not export copy.</string>
+
+    <!-- Multi-select -->
+    <string name="selected_count">%1$d selected</string>
+    <string name="action_select_all">Select all</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_move">Move</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_favorite">Favorite</string>
+    <string name="action_export">Save copy</string>
+    <string name="action_details">Details</string>
+    <string name="delete_confirm_title">Delete permanently?</string>
+    <string name="delete_confirm_body">This permanently removes the encrypted copy of %1$d item(s) from VaultLock. This cannot be undone.</string>
+    <string name="delete_confirm_action">Delete</string>
+
+    <!-- Folders -->
+    <string name="folders_title">Folders</string>
+    <string name="new_folder">New folder</string>
+    <string name="folder_name_hint">Folder name</string>
+    <string name="create_action">Create</string>
+    <string name="rename_action">Rename</string>
+    <string name="delete_folder_title">Delete folder?</string>
+    <string name="delete_folder_body">Items inside \"%1$s\" will be moved to All Media and stay safely encrypted.</string>
+    <string name="folder_all_media">All Media</string>
+    <string name="folder_item_count">%1$d items</string>
+    <string name="move_to_folder_title">Move to folder</string>
+
+    <!-- Media Viewer -->
+    <string name="viewer_close">Close viewer</string>
+    <string name="viewer_play">Play video</string>
+    <string name="viewer_pause">Pause video</string>
+    <string name="viewer_mute">Mute audio</string>
+    <string name="viewer_unmute">Unmute audio</string>
+    <string name="viewer_decrypt_error">Unable to decrypt this media file.</string>
+    <string name="metadata_title">Item Details</string>
+    <string name="metadata_encryption">Encryption</string>
+    <string name="metadata_cipher_value">AES-256-GCM (Android Keystore)</string>
+    <string name="metadata_type">Type</string>
+    <string name="metadata_size">Encrypted Size</string>
+    <string name="metadata_dimensions">Dimensions</string>
+    <string name="metadata_duration">Duration</string>
+    <string name="metadata_folder">Folder</string>
+    <string name="metadata_added">Locked On</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Security</string>
+    <string name="settings_storage_title">Encrypted Storage</string>
+    <string name="settings_storage_photos">Photos</string>
+    <string name="settings_storage_videos">Videos</string>
+    <string name="settings_storage_total">Total Vault Size</string>
+    <string name="settings_section_access">Access &amp; Lock</string>
+    <string name="settings_change_pin">Change Vault PIN</string>
+    <string name="settings_change_pin_sub">Switch between 4 or 6 digits</string>
+    <string name="settings_biometric">Biometric Unlock</string>
+    <string name="settings_biometric_sub">Use fingerprint or face to unlock</string>
+    <string name="settings_biometric_unavailable">No biometric enrolled on this device</string>
+    <string name="settings_autolock">Auto-Lock</string>
+    <string name="autolock_immediate">Immediately on background</string>
+    <string name="autolock_30s">After 30 seconds</string>
+    <string name="autolock_1m">After 1 minute</string>
+    <string name="autolock_5m">After 5 minutes</string>
+    <string name="settings_screen_capture">Block Screenshots</string>
+    <string name="settings_screen_capture_sub">Hides vault in Recents and blocks capture</string>
+    <string name="settings_section_recovery">Recovery</string>
+    <string name="settings_regen_recovery">Regenerate Recovery Code</string>
+    <string name="settings_regen_recovery_sub">Invalidates your previous code</string>
+    <string name="settings_section_display">Display</string>
+    <string name="settings_grid_columns">Grid Columns</string>
+    <string name="settings_theme">Appearance</string>
+    <string name="theme_dark">Obsidian Dark</string>
+    <string name="theme_light">Alabaster Light</string>
+    <string name="theme_system">System Default</string>
+    <string name="settings_section_privacy">Privacy Note</string>
+    <string name="settings_privacy_note">Zero storage permissions requested. VaultLock imports via Android\'s private system pickers, stores AES-256-GCM encrypted copies in internal storage, removes originals only after encryption is verified (with system confirmation when required), and excludes vault data from cloud backups.</string>
+    <string name="settings_lock_vault_button">Lock Vault Now</string>
+    <string name="pin_changed_success">Vault PIN updated successfully.</string>
+
+    <!-- Move & Remove Originals -->
+    <string name="import_mode_move">Move &amp; hide</string>
+    <string name="import_mode_copy">Copy only</string>
+    <string name="import_mode_move_hint">Encrypts via the system file picker, then removes originals after verification so they no longer appear in your Gallery.</string>
+    <string name="import_mode_copy_hint">Uses the Android Photo Picker and leaves original copies untouched in your Gallery.</string>
+    <string name="remove_originals_title">Remove originals from device?</string>
+    <string name="remove_originals_body">%1$d item(s) have been encrypted and verified inside VaultLock. Remove the original copies now so they are hidden from your Gallery app?</string>
+    <string name="remove_originals_confirm">Remove Originals</string>
+    <string name="remove_originals_keep">Keep Copies</string>
+    <string name="settings_remove_originals">After Importing (Move Mode)</string>
+    <string name="remove_mode_ask">Ask before removing originals</string>
+    <string name="remove_mode_always">Remove originals automatically</string>
+    <string name="remove_mode_never">Always keep original copies</string>
+</resources>

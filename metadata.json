@@ -1,0 +1,6 @@
+{
+  "name": "VaultLock",
+  "description": "Private encrypted folder that hides photos and videos behind a PIN and optional biometric lock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
